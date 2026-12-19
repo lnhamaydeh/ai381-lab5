@@ -10,5 +10,5 @@ resources:
   - servicemonitor.yaml
 images:
   - name: churn-api
-    newName: ghcr.io/your-github-user/your-repository-name
-    newTag: replace-with-short-sha
+    newName: ghcr.io/lnhamaydeh/ai381-lab5
+    newTag: 6a5eee0
