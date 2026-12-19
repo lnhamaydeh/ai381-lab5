@@ -11,4 +11,4 @@ resources:
 images:
   - name: churn-api
     newName: ghcr.io/lnhamaydeh/ai381-lab5
-    newTag: 6a5eee0
+    newTag: 5848ea1
